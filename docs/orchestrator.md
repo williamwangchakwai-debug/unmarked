@@ -49,4 +49,4 @@ Scale the rest of the store only after these three pages feel recognisably UN/MA
 | Operations markets | Open | Confirm launch territories, shipping, returns, tax handling |
 | Product imagery status | Open | Confirm whether approved concept visuals may appear on storefront prototypes, labelled internally as concept visuals, or whether only non-product placeholders should be used |
 | Policies and compliance | Open | Provide privacy policy, terms, returns, shipping, and any age/content requirements before public launch |
-| GitHub remote | Open | Confirm repository owner/name, visibility, and whether to install/authenticate GitHub CLI or provide an existing remote URL |
+| GitHub remote | Partially complete | Local Git repo is initialized on `main`; remote is `https://github.com/williamwangchakwai-debug/unmarked.git`; push is blocked until GitHub credentials are available locally or the GitHub app has push access |
