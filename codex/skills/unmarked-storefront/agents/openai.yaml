@@ -1,0 +1,4 @@
+interface:
+  display_name: "UNMARKED Storefront"
+  short_description: "Evolve the storefront without losing the brand."
+  default_prompt: "Use $unmarked-storefront to add a new UNMARKED product to the site."

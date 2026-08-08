@@ -1,0 +1,4 @@
+interface:
+  display_name: "UNMARKED Visual Asset Generator"
+  short_description: "Generate and validate garment visuals for Canva."
+  default_prompt: "Use $visual-asset-generator to create UNMARKED concept visuals for the approved variants."

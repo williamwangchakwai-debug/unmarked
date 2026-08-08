@@ -1,0 +1,4 @@
+interface:
+  display_name: "visual-concept-producer"
+  short_description: "UNMARKED creative workflow specialist."
+  default_prompt: "Use $visual-concept-producer for the current UNMARKED collection workflow."

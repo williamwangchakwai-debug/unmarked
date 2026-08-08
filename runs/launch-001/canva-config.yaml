@@ -1,0 +1,27 @@
+canva:
+  product_concept_source_design_id: "DAHP1plS7IE"
+  collection_review_source_design_id: "DAHP1rripN0"
+  product_concept_design_id: "DAHQBhkJQUw"
+  collection_review_design_id: "DAHQBsVSSvs"
+  product_concept_brand_template_id: "EAHQBnb3YKE"
+  collection_review_brand_template_id: "EAHQBk5i6ls"
+  product_concept_brand_template_url: "https://www.canva.com/brand/brand-templates/EAHQBnb3YKE"
+  collection_review_brand_template_url: "https://www.canva.com/brand/brand-templates/EAHQBk5i6ls"
+  product_concept_template_title: "UNMARKED — Product Concept Card MASTER"
+  collection_review_template_title: "UNMARKED — Collection Review Board MASTER"
+  product_concept_autofill_template_title: "UNMARKED - Product Concept Card AUTOFILL TEMPLATE CLEAN"
+  collection_review_autofill_template_title: "UNMARKED - Collection Review Board AUTOFILL TEMPLATE CLEAN"
+  product_output_folder: "04 — Product Concepts"
+  collection_output_folder: "05 — Collection Development"
+  product_text_field_map:
+    product_id: "PRODUCT_ID_TEXT"
+    territory: "COLLECTION_TEXT"
+    product_role: "PRODUCT_ROLE_TEXT"
+    status: "STATUS_TEXT"
+  collection_text_field_map:
+    season: "SEASON_TEXT"
+    market: "MARKET_TEXT"
+    mode: "MODE_TEXT"
+  deprecated_brand_template_ids:
+    product_concept: "EAHQBlSQh5k"
+    collection_review: "EAHQBlRfpRs"

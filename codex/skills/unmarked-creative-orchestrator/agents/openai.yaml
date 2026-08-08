@@ -1,0 +1,4 @@
+interface:
+  display_name: "UNMARKED Creative Orchestrator"
+  short_description: "Build collection territories through Canva-ready concepts."
+  default_prompt: "Use $unmarked-creative-orchestrator to build a launch collection for UNMARKED."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "UNMARKED Drop Builder"
+  short_description: "Plan and prepare a cohesive product release."
+  default_prompt: "Use $unmarked-drop to prepare the next UNMARKED capsule release."

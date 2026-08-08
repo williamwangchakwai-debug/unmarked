@@ -1,0 +1,16 @@
+{
+  "run_id": "launch-001",
+  "gate": "Gate 2",
+  "decision": "approved",
+  "approved_at": "2026-07-19",
+  "approved_scope": {
+    "launch_products": 12,
+    "visual_routes_per_product": 3,
+    "visual_routes": ["Commercial Core", "Distinctive Signature", "Editorial Direction"]
+  },
+  "status": "approved for concept development",
+  "conditions": [
+    "All fabric, construction, fit, cost, and retail fields remain proposed until sampling and supplier confirmation.",
+    "Advance one selected visual route per product to sampling and final image production after development review."
+  ]
+}

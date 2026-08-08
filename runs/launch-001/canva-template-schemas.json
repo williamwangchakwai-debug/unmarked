@@ -1,0 +1,136 @@
+{
+  "updated": "2026-07-21",
+  "product_concept_card": {
+    "brand_template_id": "EAHQBnb3YKE",
+    "url": "https://www.canva.com/brand/brand-templates/EAHQBnb3YKE",
+    "source_design_id": "DAHP1plS7IE",
+    "active_autofill_design_id": "DAHQBhkJQUw",
+    "deprecated_brand_template_id": "EAHQBlSQh5k",
+    "dataset": {
+      "PRODUCT_NAME": "text",
+      "CONCEPT_SUMMARY": "text",
+      "PRICE_SCORE": "text",
+      "SIGNATURE_DETAIL": "text",
+      "PRODUCT_ROLE_TEXT": "text",
+      "FRONT_IMAGE": "image",
+      "COLLECTION_TEXT": "text",
+      "PRODUCT_ROLE": "image",
+      "COLLECTION": "image",
+      "STATUS": "image",
+      "PRODUCT_ID_TEXT": "text",
+      "COLOURWAYS": "text",
+      "PRODUCT_ID": "image",
+      "FABRIC": "text",
+      "DETAIL_IMAGE": "image",
+      "VARIANT_ID": "text",
+      "BACK_IMAGE": "image",
+      "SILHOUETTE": "text",
+      "FIT": "text",
+      "HERO_IMAGE": "image",
+      "STATUS_TEXT": "text"
+    },
+    "validation": {
+      "status": "validated",
+      "required_text_fields": [
+        "PRODUCT_ID_TEXT",
+        "PRODUCT_NAME",
+        "COLLECTION_TEXT",
+        "CONCEPT_SUMMARY",
+        "PRICE_SCORE",
+        "SIGNATURE_DETAIL",
+        "PRODUCT_ROLE_TEXT",
+        "COLOURWAYS",
+        "FABRIC",
+        "VARIANT_ID",
+        "SILHOUETTE",
+        "FIT",
+        "STATUS_TEXT"
+      ],
+      "required_image_fields": [
+        "HERO_IMAGE",
+        "FRONT_IMAGE",
+        "BACK_IMAGE",
+        "DETAIL_IMAGE"
+      ],
+      "deprecated_locked_fields": {
+        "PRODUCT_ID": {
+          "actual": "image",
+          "replacement": "PRODUCT_ID_TEXT"
+        },
+        "COLLECTION": {
+          "actual": "image",
+          "replacement": "COLLECTION_TEXT"
+        },
+        "PRODUCT_ROLE": {
+          "actual": "image",
+          "replacement": "PRODUCT_ROLE_TEXT"
+        },
+        "STATUS": {
+          "actual": "image",
+          "replacement": "STATUS_TEXT"
+        }
+      },
+      "notes": "Canva still exposes inherited locked labels as image fields. They are retained in the schema for awareness but must be ignored by Autofill payloads."
+    }
+  },
+  "collection_review_board": {
+    "brand_template_id": "EAHQBk5i6ls",
+    "url": "https://www.canva.com/brand/brand-templates/EAHQBk5i6ls",
+    "source_design_id": "DAHP1rripN0",
+    "active_autofill_design_id": "DAHQBsVSSvs",
+    "deprecated_brand_template_id": "EAHQBlRfpRs",
+    "validation": {
+      "status": "validated",
+      "required_replacement_text_fields": [
+        "SEASON_TEXT",
+        "MARKET_TEXT",
+        "MODE_TEXT"
+      ],
+      "confirmed_schema_groups": [
+        "collection story and direction text fields",
+        "colour and material text fields",
+        "12 product image/name/meta slots",
+        "4 outfit image/title/text slots",
+        "12 scorecard product/role/price/score/risk/decision rows",
+        "approval, revision, rejection and next-action fields"
+      ],
+      "required_image_fields_confirmed": [
+        "COLLECTION_HERO_IMAGE",
+        "PRODUCT_01_IMAGE",
+        "PRODUCT_02_IMAGE",
+        "PRODUCT_03_IMAGE",
+        "PRODUCT_04_IMAGE",
+        "PRODUCT_05_IMAGE",
+        "PRODUCT_06_IMAGE",
+        "PRODUCT_07_IMAGE",
+        "PRODUCT_08_IMAGE",
+        "PRODUCT_09_IMAGE",
+        "PRODUCT_10_IMAGE",
+        "PRODUCT_11_IMAGE",
+        "PRODUCT_12_IMAGE",
+        "OUTFIT_1_IMAGE",
+        "OUTFIT_2_IMAGE",
+        "OUTFIT_3_IMAGE",
+        "OUTFIT_4_IMAGE",
+        "MATERIAL_1_IMAGE",
+        "MATERIAL_2_IMAGE",
+        "MATERIAL_3_IMAGE"
+      ],
+      "deprecated_locked_fields": {
+        "SEASON": {
+          "actual": "image",
+          "replacement": "SEASON_TEXT"
+        },
+        "MARKET": {
+          "actual": "image",
+          "replacement": "MARKET_TEXT"
+        },
+        "MODE": {
+          "actual": "image",
+          "replacement": "MODE_TEXT"
+        }
+      },
+      "notes": "The collection board schema is non-empty and broad. Canva still exposes the inherited cover badge labels as image fields, so payloads should use the replacement _TEXT fields."
+    }
+  }
+}

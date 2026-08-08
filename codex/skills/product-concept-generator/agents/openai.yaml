@@ -1,0 +1,4 @@
+interface:
+  display_name: "product-concept-generator"
+  short_description: "UNMARKED creative workflow specialist."
+  default_prompt: "Use $product-concept-generator for the current UNMARKED collection workflow."

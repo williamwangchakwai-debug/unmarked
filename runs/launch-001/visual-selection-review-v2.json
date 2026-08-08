@@ -1,0 +1,384 @@
+{
+  "run_id": "launch-001",
+  "stage": "Visual Asset Generator Pass 1 v2 \u2014 front-view exploration with stronger themes",
+  "theme_architecture": "runs/launch-001/visual-theme-architecture-v2.md",
+  "contact_sheet": "runs/launch-001/visuals/contact-sheets/front-exploration-contact-sheet_v2.png",
+  "total_front_assets": 36,
+  "passed": 36,
+  "selected_for_pass_2": [
+    "UMKD-01-01-B",
+    "UMKD-01-02-C",
+    "UMKD-01-03-C",
+    "UMKD-01-04-A",
+    "UMKD-01-05-C",
+    "UMKD-01-06-B",
+    "UMKD-01-07-C",
+    "UMKD-01-08-C",
+    "UMKD-01-09-C",
+    "UMKD-01-10-C",
+    "UMKD-01-11-C",
+    "UMKD-01-12-C"
+  ],
+  "records": [
+    {
+      "product_id": "UMKD-01-01",
+      "variant_id": "UMKD-01-01-A",
+      "product_name": "Index Heavy Tee",
+      "variant_system": "Uniform Core",
+      "visual_score": 4.4,
+      "validation_status": "PASS",
+      "selected_for_pass_2": false,
+      "selection_reason": ""
+    },
+    {
+      "product_id": "UMKD-01-01",
+      "variant_id": "UMKD-01-01-B",
+      "product_name": "Index Heavy Tee",
+      "variant_system": "Signature Utility",
+      "visual_score": 4.8,
+      "validation_status": "PASS",
+      "selected_for_pass_2": true,
+      "selection_reason": "Best anchor tee: commercial black base plus clear restrained slash construction."
+    },
+    {
+      "product_id": "UMKD-01-01",
+      "variant_id": "UMKD-01-01-C",
+      "product_name": "Index Heavy Tee",
+      "variant_system": "Mood Variant",
+      "visual_score": 4.7,
+      "validation_status": "PASS",
+      "selected_for_pass_2": false,
+      "selection_reason": ""
+    },
+    {
+      "product_id": "UMKD-01-02",
+      "variant_id": "UMKD-01-02-A",
+      "product_name": "Index Boxer Brief",
+      "variant_system": "Uniform Core",
+      "visual_score": 4.2,
+      "validation_status": "PASS",
+      "selected_for_pass_2": false,
+      "selection_reason": ""
+    },
+    {
+      "product_id": "UMKD-01-02",
+      "variant_id": "UMKD-01-02-B",
+      "product_name": "Index Boxer Brief",
+      "variant_system": "Signature Utility",
+      "visual_score": 4.5,
+      "validation_status": "PASS",
+      "selected_for_pass_2": false,
+      "selection_reason": ""
+    },
+    {
+      "product_id": "UMKD-01-02",
+      "variant_id": "UMKD-01-02-C",
+      "product_name": "Index Boxer Brief",
+      "variant_system": "Mood Variant",
+      "visual_score": 4.7,
+      "validation_status": "PASS",
+      "selected_for_pass_2": true,
+      "selection_reason": "Most differentiated underwear route; olive tone and longer leg add private-layer personality."
+    },
+    {
+      "product_id": "UMKD-01-03",
+      "variant_id": "UMKD-01-03-A",
+      "product_name": "Index Poplin Shirt",
+      "variant_system": "Uniform Core",
+      "visual_score": 4.2,
+      "validation_status": "PASS",
+      "selected_for_pass_2": false,
+      "selection_reason": ""
+    },
+    {
+      "product_id": "UMKD-01-03",
+      "variant_id": "UMKD-01-03-B",
+      "product_name": "Index Poplin Shirt",
+      "variant_system": "Signature Utility",
+      "visual_score": 4.5,
+      "validation_status": "PASS",
+      "selected_for_pass_2": false,
+      "selection_reason": ""
+    },
+    {
+      "product_id": "UMKD-01-03",
+      "variant_id": "UMKD-01-03-C",
+      "product_name": "Index Poplin Shirt",
+      "variant_system": "Mood Variant",
+      "visual_score": 4.7,
+      "validation_status": "PASS",
+      "selected_for_pass_2": true,
+      "selection_reason": "Strongest warm-city shirt personality; muted olive creates a real Soft Heat lane."
+    },
+    {
+      "product_id": "UMKD-01-04",
+      "variant_id": "UMKD-01-04-A",
+      "product_name": "Index Easy Short",
+      "variant_system": "Uniform Core",
+      "visual_score": 4.6,
+      "validation_status": "PASS",
+      "selected_for_pass_2": true,
+      "selection_reason": "Balances the louder C choices with a clean sand utility short that completes outfits."
+    },
+    {
+      "product_id": "UMKD-01-04",
+      "variant_id": "UMKD-01-04-B",
+      "product_name": "Index Easy Short",
+      "variant_system": "Signature Utility",
+      "visual_score": 4.4,
+      "validation_status": "PASS",
+      "selected_for_pass_2": false,
+      "selection_reason": ""
+    },
+    {
+      "product_id": "UMKD-01-04",
+      "variant_id": "UMKD-01-04-C",
+      "product_name": "Index Easy Short",
+      "variant_system": "Mood Variant",
+      "visual_score": 4.6,
+      "validation_status": "PASS",
+      "selected_for_pass_2": false,
+      "selection_reason": ""
+    },
+    {
+      "product_id": "UMKD-01-05",
+      "variant_id": "UMKD-01-05-A",
+      "product_name": "Close Long Trunk",
+      "variant_system": "Uniform Core",
+      "visual_score": 4.4,
+      "validation_status": "PASS",
+      "selected_for_pass_2": false,
+      "selection_reason": ""
+    },
+    {
+      "product_id": "UMKD-01-05",
+      "variant_id": "UMKD-01-05-B",
+      "product_name": "Close Long Trunk",
+      "variant_system": "Signature Utility",
+      "visual_score": 4.6,
+      "validation_status": "PASS",
+      "selected_for_pass_2": false,
+      "selection_reason": ""
+    },
+    {
+      "product_id": "UMKD-01-05",
+      "variant_id": "UMKD-01-05-C",
+      "product_name": "Close Long Trunk",
+      "variant_system": "Mood Variant",
+      "visual_score": 4.8,
+      "validation_status": "PASS",
+      "selected_for_pass_2": true,
+      "selection_reason": "Best Close Form expression; tactile, body-aware, and meaningfully different from the boxer brief."
+    },
+    {
+      "product_id": "UMKD-01-06",
+      "variant_id": "UMKD-01-06-A",
+      "product_name": "Close Rib Tank",
+      "variant_system": "Uniform Core",
+      "visual_score": 4.2,
+      "validation_status": "PASS",
+      "selected_for_pass_2": false,
+      "selection_reason": ""
+    },
+    {
+      "product_id": "UMKD-01-06",
+      "variant_id": "UMKD-01-06-B",
+      "product_name": "Close Rib Tank",
+      "variant_system": "Signature Utility",
+      "visual_score": 4.7,
+      "validation_status": "PASS",
+      "selected_for_pass_2": true,
+      "selection_reason": "Best tank balance; mushroom rib and quiet code feel sensual but still highly commercial."
+    },
+    {
+      "product_id": "UMKD-01-06",
+      "variant_id": "UMKD-01-06-C",
+      "product_name": "Close Rib Tank",
+      "variant_system": "Mood Variant",
+      "visual_score": 4.6,
+      "validation_status": "PASS",
+      "selected_for_pass_2": false,
+      "selection_reason": ""
+    },
+    {
+      "product_id": "UMKD-01-07",
+      "variant_id": "UMKD-01-07-A",
+      "product_name": "Pulse Movement Tee",
+      "variant_system": "Uniform Core",
+      "visual_score": 4.3,
+      "validation_status": "PASS",
+      "selected_for_pass_2": false,
+      "selection_reason": ""
+    },
+    {
+      "product_id": "UMKD-01-07",
+      "variant_id": "UMKD-01-07-B",
+      "product_name": "Pulse Movement Tee",
+      "variant_system": "Signature Utility",
+      "visual_score": 4.6,
+      "validation_status": "PASS",
+      "selected_for_pass_2": false,
+      "selection_reason": ""
+    },
+    {
+      "product_id": "UMKD-01-07",
+      "variant_id": "UMKD-01-07-C",
+      "product_name": "Pulse Movement Tee",
+      "variant_system": "Mood Variant",
+      "visual_score": 4.9,
+      "validation_status": "PASS",
+      "selected_for_pass_2": true,
+      "selection_reason": "Best everyday workout identity; deep teal and ventilation make Pulse System legible."
+    },
+    {
+      "product_id": "UMKD-01-08",
+      "variant_id": "UMKD-01-08-A",
+      "product_name": "Pulse Training Short",
+      "variant_system": "Uniform Core",
+      "visual_score": 4.4,
+      "validation_status": "PASS",
+      "selected_for_pass_2": false,
+      "selection_reason": ""
+    },
+    {
+      "product_id": "UMKD-01-08",
+      "variant_id": "UMKD-01-08-B",
+      "product_name": "Pulse Training Short",
+      "variant_system": "Signature Utility",
+      "visual_score": 4.6,
+      "validation_status": "PASS",
+      "selected_for_pass_2": false,
+      "selection_reason": ""
+    },
+    {
+      "product_id": "UMKD-01-08",
+      "variant_id": "UMKD-01-08-C",
+      "product_name": "Pulse Training Short",
+      "variant_system": "Mood Variant",
+      "visual_score": 4.9,
+      "validation_status": "PASS",
+      "selected_for_pass_2": true,
+      "selection_reason": "Best movement short; deep teal, curved hem, and venting form a clear set with the tee."
+    },
+    {
+      "product_id": "UMKD-01-09",
+      "variant_id": "UMKD-01-09-A",
+      "product_name": "Pulse Pack Shell",
+      "variant_system": "Uniform Core",
+      "visual_score": 4.4,
+      "validation_status": "PASS",
+      "selected_for_pass_2": false,
+      "selection_reason": ""
+    },
+    {
+      "product_id": "UMKD-01-09",
+      "variant_id": "UMKD-01-09-B",
+      "product_name": "Pulse Pack Shell",
+      "variant_system": "Signature Utility",
+      "visual_score": 4.7,
+      "validation_status": "PASS",
+      "selected_for_pass_2": false,
+      "selection_reason": ""
+    },
+    {
+      "product_id": "UMKD-01-09",
+      "variant_id": "UMKD-01-09-C",
+      "product_name": "Pulse Pack Shell",
+      "variant_system": "Mood Variant",
+      "visual_score": 4.8,
+      "validation_status": "PASS",
+      "selected_for_pass_2": true,
+      "selection_reason": "Best shell personality; muted olive and diagonal utility seams add night-city function."
+    },
+    {
+      "product_id": "UMKD-01-10",
+      "variant_id": "UMKD-01-10-A",
+      "product_name": "Transit Pack Overshirt",
+      "variant_system": "Uniform Core",
+      "visual_score": 4.3,
+      "validation_status": "PASS",
+      "selected_for_pass_2": false,
+      "selection_reason": ""
+    },
+    {
+      "product_id": "UMKD-01-10",
+      "variant_id": "UMKD-01-10-B",
+      "product_name": "Transit Pack Overshirt",
+      "variant_system": "Signature Utility",
+      "visual_score": 4.6,
+      "validation_status": "PASS",
+      "selected_for_pass_2": false,
+      "selection_reason": ""
+    },
+    {
+      "product_id": "UMKD-01-10",
+      "variant_id": "UMKD-01-10-C",
+      "product_name": "Transit Pack Overshirt",
+      "variant_system": "Mood Variant",
+      "visual_score": 4.8,
+      "validation_status": "PASS",
+      "selected_for_pass_2": true,
+      "selection_reason": "Best transit overshirt; modular pocket and olive tone make it a brand-building layer."
+    },
+    {
+      "product_id": "UMKD-01-11",
+      "variant_id": "UMKD-01-11-A",
+      "product_name": "Transit Travel Trouser",
+      "variant_system": "Uniform Core",
+      "visual_score": 4.2,
+      "validation_status": "PASS",
+      "selected_for_pass_2": false,
+      "selection_reason": ""
+    },
+    {
+      "product_id": "UMKD-01-11",
+      "variant_id": "UMKD-01-11-B",
+      "product_name": "Transit Travel Trouser",
+      "variant_system": "Signature Utility",
+      "visual_score": 4.5,
+      "validation_status": "PASS",
+      "selected_for_pass_2": false,
+      "selection_reason": ""
+    },
+    {
+      "product_id": "UMKD-01-11",
+      "variant_id": "UMKD-01-11-C",
+      "product_name": "Transit Travel Trouser",
+      "variant_system": "Mood Variant",
+      "visual_score": 4.7,
+      "validation_status": "PASS",
+      "selected_for_pass_2": true,
+      "selection_reason": "Most distinctive travel trouser; angled pocket/seam creates useful personality without costume."
+    },
+    {
+      "product_id": "UMKD-01-12",
+      "variant_id": "UMKD-01-12-A",
+      "product_name": "Transit Tote",
+      "variant_system": "Uniform Core",
+      "visual_score": 4.3,
+      "validation_status": "PASS",
+      "selected_for_pass_2": false,
+      "selection_reason": ""
+    },
+    {
+      "product_id": "UMKD-01-12",
+      "variant_id": "UMKD-01-12-B",
+      "product_name": "Transit Tote",
+      "variant_system": "Signature Utility",
+      "visual_score": 4.6,
+      "validation_status": "PASS",
+      "selected_for_pass_2": false,
+      "selection_reason": ""
+    },
+    {
+      "product_id": "UMKD-01-12",
+      "variant_id": "UMKD-01-12-C",
+      "product_name": "Transit Tote",
+      "variant_system": "Mood Variant",
+      "visual_score": 4.8,
+      "validation_status": "PASS",
+      "selected_for_pass_2": true,
+      "selection_reason": "Best tote; modular front pocket gives the accessory function and visual identity."
+    }
+  ]
+}

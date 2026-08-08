@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>UNMARKED | No Label Required</title>
+    <meta
+      name="description"
+      content="UNMARKED is premium everyday streetwear for the unlabelled generation."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" data-header>
+      <a class="brand-mark" href="#top" aria-label="UNMARKED home">UNMARKED</a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="#drop">First Drop</a>
+        <a href="#details">Details</a>
+        <a href="#essentials">Essentials</a>
+        <a href="#waitlist">Waitlist</a>
+      </nav>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" data-menu-toggle>
+        <span></span>
+        <span></span>
+      </button>
+    </header>
+
+    <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile navigation" data-menu>
+      <a href="#drop">First Drop</a>
+      <a href="#details">Details</a>
+      <a href="#essentials">Essentials</a>
+      <a href="#waitlist">Waitlist</a>
+    </nav>
+
+    <main id="top">
+      <section class="hero section-grid" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow">No Labels / Drop 01</p>
+          <h1 id="hero-title">UNMARKED</h1>
+          <p class="hero-line">No label required.</p>
+          <p class="hero-text">
+            Premium everyday streetwear for the unlabelled generation. Made for
+            the people who do not need to explain.
+          </p>
+          <div class="hero-actions" aria-label="Primary actions">
+            <a class="button button-dark" href="#drop">View First Drop</a>
+            <a class="button button-light" href="#waitlist">Join Waitlist</a>
+          </div>
+        </div>
+        <div class="hero-media" aria-label="UNMARKED campaign preview">
+          <img src="assets/hero-campaign.png" alt="UNMARKED campaign model wearing minimal streetwear" />
+          <div class="media-note">
+            <span>UMKD</span>
+            <span>Singapore / Hong Kong / Taipei</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="statement" aria-label="Brand statement">
+        <p>We exist in the spaces between labels.</p>
+        <p>We move quietly.</p>
+        <p>We recognise each other without saying much.</p>
+      </section>
+
+      <section class="collection" id="drop" aria-labelledby="drop-title">
+        <div class="section-heading">
+          <p class="eyebrow">First Collection</p>
+          <h2 id="drop-title">NO LABELS</h2>
+          <p>
+            A narrow first drop of wearable streetwear basics: tees, fleece,
+            utility layers, and quiet accessories.
+          </p>
+        </div>
+
+        <div class="drop-layout">
+          <figure class="drop-board">
+            <img src="assets/drop-products.png" alt="UNMARKED first drop product mockups" />
+            <figcaption>Drop 01 mockups / Warm Utility Premium direction</figcaption>
+          </figure>
+
+          <div class="shop-panel" aria-label="Shop products">
+            <div class="filter-row" role="list" aria-label="Product filters">
+              <button class="filter-chip is-active" type="button" data-filter="all">All</button>
+              <button class="filter-chip" type="button" data-filter="apparel">Apparel</button>
+              <button class="filter-chip" type="button" data-filter="accessories">Accessories</button>
+              <button class="filter-chip" type="button" data-filter="utility">Utility</button>
+            </div>
+            <div class="product-grid" data-product-grid></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="product-focus" aria-live="polite" aria-labelledby="selected-title">
+        <div class="focus-visual" data-focus-visual>
+          <span data-focus-code>UN/01</span>
+        </div>
+        <div class="focus-panel">
+          <p class="eyebrow" data-focus-badge>First Drop</p>
+          <h2 id="selected-title" data-focus-name>Washed Black Oversized Tee</h2>
+          <p class="focus-price" data-focus-price>HKD 499</p>
+          <p data-focus-description>
+            A heavyweight oversized tee with a quiet chest mark and coded back print.
+          </p>
+
+          <div class="option-group" aria-label="Colour selection">
+            <span>Colour</span>
+            <div class="swatches" data-focus-swatches></div>
+          </div>
+
+          <div class="option-group" aria-label="Size selection">
+            <span>Size</span>
+            <div class="size-grid" data-focus-sizes></div>
+          </div>
+
+          <button class="button button-dark full-width" type="button">Join Product Waitlist</button>
+
+          <dl class="detail-list" data-focus-details></dl>
+        </div>
+      </section>
+
+      <section class="details-section" id="details" aria-labelledby="details-title">
+        <div class="section-heading">
+          <p class="eyebrow">Graphic Language</p>
+          <h2 id="details-title">Details for those who notice.</h2>
+        </div>
+        <div class="details-grid">
+          <article class="detail-card">
+            <span>/</span>
+            <h3>Slash Device</h3>
+            <p>Hidden separation. Dual identity. A small signal, never a slogan.</p>
+          </article>
+          <article class="detail-card dark">
+            <span>U/M</span>
+            <h3>Tiny Embroidery</h3>
+            <p>Placed at chest, sleeve, or hem. Close enough to recognise.</p>
+          </article>
+          <article class="detail-image">
+            <img src="assets/identity-system.png" alt="UNMARKED identity system and palette board" />
+          </article>
+          <article class="detail-card">
+            <span>UN/01</span>
+            <h3>Product Codes</h3>
+            <p>Numbered details for drops, essentials, and private releases.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="editorial-band" aria-labelledby="campaign-title">
+        <div>
+          <p class="eyebrow">Campaign Note</p>
+          <h2 id="campaign-title">Seen by the right people.</h2>
+        </div>
+        <p>
+          Not for everyone. Not for show. Just quality, comfort, and those who
+          get it.
+        </p>
+      </section>
+
+      <section class="essentials" id="essentials" aria-labelledby="essentials-title">
+        <div class="section-heading">
+          <p class="eyebrow">Coming Later</p>
+          <h2 id="essentials-title">Essentials, unmarked.</h2>
+          <p>
+            Underwear, base layers, socks, lounge shorts, and daily pieces
+            designed for comfort without performance.
+          </p>
+        </div>
+        <div class="essentials-row">
+          <div class="essential-item">
+            <span>01</span>
+            <strong>Base-layer tees</strong>
+          </div>
+          <div class="essential-item">
+            <span>02</span>
+            <strong>Premium underwear</strong>
+          </div>
+          <div class="essential-item">
+            <span>03</span>
+            <strong>Everyday socks</strong>
+          </div>
+          <div class="essential-item">
+            <span>04</span>
+            <strong>Travel basics</strong>
+          </div>
+        </div>
+      </section>
+
+      <section class="waitlist" id="waitlist" aria-labelledby="waitlist-title">
+        <div class="waitlist-copy">
+          <p class="eyebrow">Private Release</p>
+          <h2 id="waitlist-title">First drop coming soon.</h2>
+          <p>Join for early access. No spam. No noise.</p>
+        </div>
+        <form class="waitlist-form" data-waitlist-form>
+          <label>
+            <span>Email</span>
+            <input type="email" name="email" placeholder="you@example.com" required />
+          </label>
+          <label>
+            <span>City</span>
+            <select name="city" required>
+              <option value="">Select city</option>
+              <option>Singapore</option>
+              <option>Hong Kong</option>
+              <option>Taipei</option>
+              <option>Bangkok</option>
+              <option>Seoul</option>
+              <option>Other</option>
+            </select>
+          </label>
+          <button class="button button-dark" type="submit">Join the List</button>
+          <p class="form-message" data-form-message role="status"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="brand-mark" href="#top">UNMARKED</a>
+      <p>No labels. No boxes. No explanation.</p>
+      <div>
+        <a href="#drop">Shop</a>
+        <a href="#waitlist">Early Access</a>
+        <a href="https://www.instagram.com/" target="_blank" rel="noreferrer">Instagram</a>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,4 @@
+interface:
+  display_name: "UNMARKED Brand Voice"
+  short_description: "Keep UNMARKED copy and identity consistent."
+  default_prompt: "Use $unmarked-brand to write product copy for the next UNMARKED drop."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "concept-merchandiser"
+  short_description: "UNMARKED creative workflow specialist."
+  default_prompt: "Use $concept-merchandiser for the current UNMARKED collection workflow."
