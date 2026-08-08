@@ -49,4 +49,5 @@ Scale the rest of the store only after these three pages feel recognisably UN/MA
 | Operations markets | Open | Confirm launch territories, shipping, returns, tax handling |
 | Product imagery status | Open | Confirm whether approved concept visuals may appear on storefront prototypes, labelled internally as concept visuals, or whether only non-product placeholders should be used |
 | Policies and compliance | Open | Provide privacy policy, terms, returns, shipping, and any age/content requirements before public launch |
-| GitHub remote | Partially complete | Local Git repo is initialized on `main`; remote is `https://github.com/williamwangchakwai-debug/unmarked.git`; push is blocked until GitHub credentials are available locally or the GitHub app has push access |
+| GitHub remote | Complete | Local `main` tracks `origin/main` at `https://github.com/williamwangchakwai-debug/unmarked.git` |
+| Shopify store connection | Connected | Store URL is `i0ztx1-an.myshopify.com`; live theme is `Horizon` `#199636451409`; unpublished theme is `Fabric` `#199636615249`; do not edit live theme directly |

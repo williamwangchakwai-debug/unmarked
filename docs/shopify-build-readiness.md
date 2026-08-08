@@ -5,11 +5,23 @@ This file digests `UNMARKED_Codex_Knowledge_Pack.zip` into the current repositor
 ## Locked Direction
 
 - Commerce platform: Shopify.
+- Connected store: `i0ztx1-an.myshopify.com`.
 - Initial architecture: Shopify theme, not headless.
 - Functional starting point: Dawn, treated as infrastructure rather than visual direction.
 - Theme workflow: development -> staging -> production.
 - Production safety: never edit the live production theme directly.
 - Product safety: create Shopify products as draft only until owner approval.
+
+## Store Theme Inventory
+
+Checked with Shopify CLI on 8 August 2026:
+
+| Theme | Role | ID |
+| --- | --- | --- |
+| Horizon | Live | `199636451409` |
+| Fabric | Unpublished | `199636615249` |
+
+`Horizon` is the live production theme and must not be edited directly. `Fabric` is available as an unpublished theme, but the current build brief still recommends creating the UN/MARKED prototype from a controlled theme codebase rather than modifying an unknown theme without review.
 
 ## Brand Translation For Shopify
 
